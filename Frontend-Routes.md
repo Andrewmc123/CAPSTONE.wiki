@@ -1,13 +1,13 @@
 Route Path	Description
 - /	- Landing page with login, signup, and demo user options
-- /feed	Home feed showing all photo posts
-- /posts/new	Create new photo post with facial recognition option
-- /posts/:postId	Detailed view of a single photo post
-- /posts/:postId/edit	Edit an existing post
-- /users/:userId	View a user's profile with all their posts
-- /profile/edit	Edit your own user profile
-- /friends	List of your friends
-- /friend-requests	View and respond to incoming/outgoing friend requests
-- /face/upload	Upload an image to detect faces
-- /face/results	Results page for matched users from facial recognition
-- *	404 Page Not Found
+- /feed	- Home feed showing all photo posts
+- /posts/new	- Create new photo post with facial recognition option
+- /posts/:postId	- Detailed view of a single photo post
+- /posts/:postId/edit	- Edit an existing post
+- /users/:userId	- View a user's profile with all their posts
+- /profile/edit	- Edit your own user profile
+- /friends	- List of your friends
+- /friend-requests	- View and respond to incoming/outgoing friend requests
+- /face/upload	- Upload an image to detect faces
+- /face/results	- Results page for matched users from facial recognition
+- *	- 404 Page Not Found
