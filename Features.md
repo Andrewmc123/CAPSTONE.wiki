@@ -1,6 +1,6 @@
 
 Core Features
-1. ## User Authentication
+## 1.  User Authentication
 Sign up, login, and logout functionality.
 
 Session-based user tracking using Flask-Login.
