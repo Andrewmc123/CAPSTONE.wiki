@@ -1,45 +1,63 @@
+## Public Routes (No Auth Required)
+- / - LandingPage – Landing page with login, signup, and demo user options
 
-## FeedPage – Home feed showing all photo posts
+- /login - LoginForm – Login modal or full-page login
 
-- /posts/new
+- /signup - SignupForm – Signup modal or full-page signup
+
+## Routes (Login Required)
+
+## Feedpage (home)
+- /feed  – Home feed showing all photo posts
+
 ## CreatePostForm – Create new post with photo and optional face recognition
+- /posts/new
 
-- /posts/:postId
 ## PostDetailPage – View a single post in detail, with likes and comments
+- /posts/:postId
 
-- /posts/:postId/edit
 ## EditPostForm – Edit an existing photo post
+- /posts/:postId/edit
+
+
 
 ## User Profile Routes
-- /users/:userId
+
 ## UserProfilePage – View another user's public profile
+- /users/:userId
 
-- /profile
 ## MyProfilePage – View your own profile and your posts
+- /profile
 
-- /profile/edit
 ## EditProfileForm – Edit your user profile info
+- /profile/edit
 
 ## Comments 
-- Inside /posts/:postId
+
+
 ## CommentForm – Add, edit, or delete comments under posts
+- Inside /posts/:postId
 
 ## Likes Inside post feed
 - LikeButton Like or unlike a post
 
-## Friends System
-- /friends
+## Friends 
+
 ## FriendsPage – List of your current friends
+- /friends
 
-- /friend-requests
 ## FriendRequestsPage – View, accept, or deny incoming/outgoing friend requests
+- /friend-requests
 
-## Face Recognition
-- /face/upload
+## Face Recognition (BONUS)
+
+
 ## FaceUploadPage – Upload a photo to run face recognition
+- /face/upload
 
-- /face/results
 ## FaceMatchResults – Show friend matches from uploaded face
+- /face/results
+
 
 ## Fallback *
 - NotFoundPage – 404 - Page Not Found
