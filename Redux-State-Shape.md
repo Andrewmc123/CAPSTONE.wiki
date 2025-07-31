@@ -5,84 +5,58 @@
       id,
       username,
       email,
-      profileImageUrl,
-      bio
+      ...
     }
   },
-
   posts: {
     [postId]: {
       id,
       userId,
       imageUrl,
       caption,
-      createdAt,
-      updatedAt,
-      comments: [commentId],
-      likes: [userId]
+      ...
     }
   },
-
   comments: {
     [commentId]: {
       id,
-      userId,
       postId,
-      content,
-      createdAt,
-      updatedAt
+      userId,
+      content
     }
   },
-
   likes: {
-    [postId]: {
-      [userId]: true
+    [likeId]: {
+      id,
+      postId,
+      userId
     }
   },
-
   friends: {
-    [userId]: {
-      status: 'accepted' | 'pending' | 'requested'
+    [friendId]: {
+      id,
+      user1Id,
+      user2Id,
+      status
     }
   },
-
   friendRequests: {
-    incoming: [userId],
-    outgoing: [userId]
-  },
-
-  faceRecognition: {
-    upload: {
-      file: null,
-      status: 'idle' | 'uploading' | 'success' | 'error'
-    },
-    results: {
-      matches: [
-        {
-          userId,
-          confidenceScore,
-          profileImageUrl,
-          username
-        }
-      ]
+    [requestId]: {
+      id,
+      senderId,
+      receiverId,
+      status
     }
   },
-
-  ui: {
-    modals: {
-      login: false,
-      signup: false,
-      commentForm: null,
-      editProfile: false,
-      postEditor: null
-    },
-    errors: {
-      login: [],
-      signup: [],
-      post: [],
-      comment: [],
-      friend: [],
-      faceRecognition: []
+  notifications: {
+    [notificationId]: {
+      id,
+      senderId,
+      receiverId,
+      type,
+      message,
+      is_read,
+      created_at
     }
   }
 }
