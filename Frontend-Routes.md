@@ -1,34 +1,13 @@
-## Auth Routes (No Auth Required)
-Path	Component	Description
-/	LandingPage	Welcome screen with login/signup/demo
-/login	LoginForm	Login form modal or standalone page
-/signup	SignupForm	Signup form modal or standalone page
- ## Protected Routes (Login Required)
-Path	Component	Description
-/home	FeedPage	Main feed showing all posts
-/posts/new	CreatePostForm	Create a new post with caption + photo
-/posts/:postId	PostDetailPage	View single post w/ likes and comments
-/posts/:postId/edit	EditPostForm	Edit your post
-
-## User Profile Routes
-Path	Component	Description
-/users/:userId	UserProfilePage	View someone else's public profile
-/profile	MyProfilePage	View your own profile and posts
-/profile/edit	EditProfileForm	Edit your profile info
-
-## Comment Routes (Inline or Modal)
-Context	Component	Description
-Inside /posts/:id	CommentForm	Add, edit, or delete comments
- Likes (Inline)
-Context	Component	Description
-Inside post tiles	LikeButton	Like or unlike a post
-
-## Friends System
-Path	Component	Description
-/friends	FriendsPage	List of all current friends
-/friends/requests	FriendRequestsPage	Handle friend requests (accept/deny)
-
-## Face Recognition
-Path	Component	Description
-/faces/upload	FaceUploadPage	Upload a photo for face recognition
-/faces/match	FaceMatchResults	Show face match results from your friends
+Route Path	Description
+- /	- Landing page with login, signup, and demo user options
+- /feed	Home feed showing all photo posts
+- /posts/new	Create new photo post with facial recognition option
+- /posts/:postId	Detailed view of a single photo post
+- /posts/:postId/edit	Edit an existing post
+- /users/:userId	View a user's profile with all their posts
+- /profile/edit	Edit your own user profile
+- /friends	List of your friends
+- /friend-requests	View and respond to incoming/outgoing friend requests
+- /face/upload	Upload an image to detect faces
+- /face/results	Results page for matched users from facial recognition
+- *	404 Page Not Found
