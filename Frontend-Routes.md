@@ -49,6 +49,10 @@
 ## FriendRequestsPage – View, accept, or deny incoming/outgoing friend requests
 - /friend-requests
 
+## Notifications
+
+ - /notifications - NotificationsPage – View your recent notifications
+
 ## Face Recognition (BONUS)
 
 
