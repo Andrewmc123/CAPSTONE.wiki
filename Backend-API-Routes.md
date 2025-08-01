@@ -53,6 +53,14 @@ PUT /api/friends/accept/<int:user_id> — Accept a friend request
 
 DELETE /api/friends/<int:user_id> — Remove friend or deny request
 
+## Notification Routes
+- Manage notifications for user actions (likes, comments, friend requests, etc).
+
+- GET /api/notifications — Get all notifications for the current user
+- POST /api/notifications — Create a new notification
+- PUT /api/notifications/<int:notification_id> — Mark notification as read or update it
+- DELETE /api/notifications/<int:notification_id> — Delete a notification
+
 ## Face Recognition Routes
 Handle face data and uploads.
 
