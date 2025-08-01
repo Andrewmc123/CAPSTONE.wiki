@@ -41,7 +41,7 @@ Each notification includes type (like, comment, friend), sender info, and timest
 Unread notifications are tracked and can be marked as read.
 Notifications are displayed in the nav and profile.
 
- Bonus Features
+## Bonus Features
 ## 7. Face Recognition
 Real-time face recognition integrated using OpenCV and face_recognition.
 
