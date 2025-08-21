@@ -1,67 +1,92 @@
-## User Routes
-- Get or edit user data.
+Backend API Routes
+- Authentication Routes
+Handle user authentication and session management.
 
-- GET /api/users — Get all users
+- POST /api/auth/login - Login user
 
-- GET /api/users/<int:user_id> — Get one user
+- POST /api/auth/signup - Register new user
 
-- PUT /api/users/<int:user_id> — Update user profile
+- GET /api/auth/logout - Logout user
 
-- DELETE /api/users/<int:user_id> — Delete user
+- GET /api/auth/ - Check authentication status
 
- ## Post Routes
-- Create, read, update, delete posts.
+- GET /api/auth/unauthorized - Unauthorized access response
 
-- GET /api/posts — Get all posts
+- User Routes
+Get or edit user data.
 
-- GET /api/posts/<int:post_id> — Get single post
+- GET /api/users/ - Get all users
 
-- POST /api/posts — Create a post
+- GET /api/users/<int:id> - Get one user
 
-- PUT /api/posts/<int:post_id> — Edit a post
+- GET /api/users/search?username=<username> - Search user by username
 
-- DELETE /api/posts/<int:post_id> — Delete a post
+- Post Routes
+Create, read, update, delete posts.
 
-## Comment Routes
-- Manage comments on posts.
+- GET /api/posts/ - Get all posts
 
-- GET /api/posts/<int:post_id>/comments — Get all comments for a post
+- GET /api/posts/user/<int:user_id> - Get user's posts
 
-- POST /api/posts/<int:post_id>/comments — Add comment to post
+- GET /api/posts/friends - Get friends' posts
 
-- PUT /api/comments/<int:comment_id> — Edit a comment
+- PUT /api/posts/<int:post_id> - Edit a post
 
-- DELETE /api/comments/<int:comment_id> — Delete a comment
+- DELETE /api/posts/<int:post_id> - Delete a post
 
- ## Like Routes
-- Handle likes on posts.
+- Comment Routes
+Manage comments on posts.
 
-- POST /api/posts/<int:post_id>/likes — Like a post
+- GET /api/comments/ - Get all comments (optional feed)
 
-- DELETE /api/posts/<int:post_id>/likes — Unlike a post
+- POST /api/comments/<int:post_id> - Add comment to post
 
-- GET /api/posts/<int:post_id>/likes — Get like count and user IDs (optional)
+- PUT /api/comments/<int:comment_id> - Edit a comment
 
- ## Friend Routes
-- Send, accept, deny friend requests.
+- DELETE /api/comments/<int:comment_id> - Delete a comment
 
-- GET /api/friends — Get current user’s friends
+- Like Routes
+Handle likes on posts.
 
-- POST /api/friends/request/<int:user_id> — Send a friend request
+- POST /api/likes/<int:post_id> - Like a post
 
-- PUT /api/friends/accept/<int:user_id> — Accept a friend request
+- DELETE /api/likes/<int:post_id> - Unlike a post
 
-- DELETE /api/friends/<int:user_id> — Remove friend or deny request
+- Friend Routes
+Send, accept, deny friend requests.
 
-## Notification Routes
-- Manage notifications for user actions (likes, comments, friend requests, etc).
+- GET /api/friends/ - Get current user's friends
 
-- GET /api/notifications — Get all notifications for the current user
-- POST /api/notifications — Create a new notification
-- PUT /api/notifications/<int:notification_id> — Mark notification as read or update it
-- DELETE /api/notifications/<int:notification_id> — Delete a notification
+- GET /api/friends/pending - Get pending friend requests
 
-## Face Recognition Routes
-- Handle face data and uploads.
+- POST /api/friends/add - Send a friend request
 
-- POST /api/faces/upload — Upload an image for face scan
+- POST /api/friends/accept/<int:friend_id> - Accept a friend request
+
+- DELETE /api/friends/delete/<int:friend_id> - Remove friend
+
+- Notification Routes
+Manage notifications for user actions (likes, comments, friend requests, etc).
+
+- GET /api/notifications/ - Get all notifications for current user
+
+- Camera & Face Recognition Routes
+Handle face detection and recognition.
+
+- POST /api/camera/detect - Detect faces in image
+
+- POST /api/camera/recognize - Recognize face from encoding
+
+- POST /api/camera/register - Register new face encoding
+
+- Vault Routes
+Manage secure content storage with face recognition.
+
+- GET /api/vault/faces - Get user's face encodings
+
+- DELETE /api/vault/faces/<int:face_id> - Delete face encoding
+
+- GET /api/vault/content - Get vault content
+
+- POST /api/vault/content - Add content to vault
+
