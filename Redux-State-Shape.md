@@ -1,10 +1,10 @@
-{
+``` {
   session: {
     user: {
       id: number,
       username: string,
       email: string,
-      firstname: string,
+      firstname: string,#
       lastname: string,
       profile_img: string,
       created_at: string,
@@ -178,4 +178,4 @@
     loading: boolean,
     error: string | null
   }
-}
+} ```
