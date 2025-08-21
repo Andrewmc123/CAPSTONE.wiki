@@ -1,5 +1,5 @@
 Backend API Routes
-- Authentication Routes
+#  Authentication Routes
 Handle user authentication and session management.
 
 - POST /api/auth/login - Login user
@@ -12,7 +12,7 @@ Handle user authentication and session management.
 
 - GET /api/auth/unauthorized - Unauthorized access response
 
-- User Routes
+# User Routes
 Get or edit user data.
 
 - GET /api/users/ - Get all users
@@ -21,7 +21,7 @@ Get or edit user data.
 
 - GET /api/users/search?username=<username> - Search user by username
 
-- Post Routes
+# Post Routes
 Create, read, update, delete posts.
 
 - GET /api/posts/ - Get all posts
@@ -34,7 +34,7 @@ Create, read, update, delete posts.
 
 - DELETE /api/posts/<int:post_id> - Delete a post
 
-- Comment Routes
+# Comment Routes
 Manage comments on posts.
 
 - GET /api/comments/ - Get all comments (optional feed)
@@ -45,14 +45,14 @@ Manage comments on posts.
 
 - DELETE /api/comments/<int:comment_id> - Delete a comment
 
-- Like Routes
+#  Like Routes
 Handle likes on posts.
 
 - POST /api/likes/<int:post_id> - Like a post
 
 - DELETE /api/likes/<int:post_id> - Unlike a post
 
-- Friend Routes
+# Friend Routes
 Send, accept, deny friend requests.
 
 - GET /api/friends/ - Get current user's friends
@@ -65,7 +65,7 @@ Send, accept, deny friend requests.
 
 - DELETE /api/friends/delete/<int:friend_id> - Remove friend
 
-- Notification Routes
+#  Notification Routes
 Manage notifications for user actions (likes, comments, friend requests, etc).
 
 - GET /api/notifications/ - Get all notifications for current user
@@ -79,7 +79,7 @@ Handle face detection and recognition.
 
 - POST /api/camera/register - Register new face encoding
 
-- Vault Routes
+# Vault Routes
 Manage secure content storage with face recognition.
 
 - GET /api/vault/faces - Get user's face encodings
